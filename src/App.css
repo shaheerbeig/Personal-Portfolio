@@ -1,0 +1,9 @@
+/* Reset main margin since sidebar is gone */
+#main {
+    margin-left: 0 !important;
+    width: 100%;
+}
+
+.app {
+    overflow-x: hidden;
+}

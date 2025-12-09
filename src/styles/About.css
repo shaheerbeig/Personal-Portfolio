@@ -1,0 +1,150 @@
+.about-section {
+    padding: 100px 0;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.about-container {
+    display: flex;
+    align-items: flex-start;
+    /* Align to top */
+    gap: 60px;
+    justify-content: space-between;
+}
+
+.about-image-wrapper {
+    flex: 1;
+    max-width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    object-fit: contain;
+    /* Optional: Add a subtle shadow or float effect */
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+}
+
+.about-content {
+    flex: 1.2;
+    color: #333;
+}
+
+.about-greeting {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+.about-bio,
+.about-approach {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #4b5563;
+    margin-bottom: 1.5rem;
+}
+
+.about-approach {
+    font-style: italic;
+    border-left: 4px solid var(--primary);
+    padding-left: 15px;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 0 8px 8px 0;
+}
+
+.about-specialization-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
+
+.specialization-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.specialization-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    color: #4b5563;
+}
+
+.check-icon {
+    color: var(--primary);
+    /* Use primary color from global vars */
+    margin-right: 12px;
+    margin-top: 4px;
+    /* Align with text top */
+    flex-shrink: 0;
+}
+
+.about-cta {
+    margin-top: 2rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.cta-highlight {
+    color: var(--primary);
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .about-image-wrapper,
+    .about-content {
+        max-width: 100%;
+        flex: auto;
+    }
+
+    .about-image {
+        max-width: 400px;
+    }
+
+    .about-greeting {
+        text-align: center;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .about-section {
+        background-color: #111827;
+    }
+
+    .about-greeting {
+        color: #f3f4f6;
+    }
+
+    .about-bio,
+    .about-approach,
+    .specialization-item {
+        color: #d1d5db;
+    }
+
+    .about-specialization-title {
+        color: #e5e7eb;
+    }
+
+    .about-approach {
+        background: #1f2937;
+    }
+}
